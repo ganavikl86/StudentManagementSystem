@@ -8,7 +8,7 @@ public class Connect {
 public static Connection getConnect() {
 	String url="jdbc:mysql://localhost:3306/student_app";
 	String user="root";
-	String password="ganavi";
+	String password=System.getenv("DB_PASSWORD");
 	Connection con=null;
 	try {
 		Class.forName("com.mysql.cj.jdbc.Driver");
