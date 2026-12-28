@@ -33,7 +33,6 @@ The Student Management System is a web-based application developed using Java, J
 - Git and GitHub
 
 ## Project Structure
-
 StudentManagement/
 ├── src/
 │   └── main/
