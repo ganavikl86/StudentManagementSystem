@@ -34,14 +34,18 @@ The Student Management System is a web-based application developed using Java, J
 
 ## Project Structure
 StudentManagement/
+│
 ├── src/
 │   └── main/
 │       └── java/
-│           └── com/studentapp/
+│           └── com/
+│               └── studentapp/
+│
 ├── src/main/webapp/
 │   ├── WEB-INF/
 │   ├── css/
 │   └── JSP Files
+│
 ├── StudentManagement.war
 └── Dockerfile
 
